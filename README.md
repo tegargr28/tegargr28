@@ -1,30 +1,17 @@
 
 ![tegargr28](img/tegar.png)
-<!--
-**tegargr28/tegargr28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### About Me 👨‍💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-### About Me👨‍💻
+QA engineer focused on manual, API, and automation testing. My portfolio is built on executed test work, not coursework: 47 test cases run against the ParaBank demo with 8 documented bugs (3 of them Critical), 76 Cypress tests with CI on OrangeHRM, 66 manual test cases on SauceDemo, and QA for CHALIGULA, a live e-commerce app I built and deployed myself. I also build AI tools for testing, including an agent that tests web apps through a real browser and writes bug reports.
 
- I am developing my skills in Quality Assurance through self-directed learning and hands-on practice. I have gained knowledge of manual testing, organizing test cases using Google Sheets, and documenting bugs with clear reproduction steps, expected and actual results, and supporting evidence such as screenshots or videos. I am continuously improving my understanding of software testing and eager to contribute to a QA team by ensuring software quality through careful, structured, and detail-oriented testing.
+### 🔧 Tech & Tools
 
-### 🔧 Tech & Tools I'm Learning
-
-- Manual Testing (Test Case, Test Plan, Bug Report)
-- API Testing Using Postman
-- Automation Testing (Selenium, Appium, Cypress)
-- SQL (Basic Query & Data Validation)
-- Git & GitHub
+- Manual Testing (Test Case, Test Plan, Bug Report, RTM)
+- API Testing (Postman)
+- Automation Testing (Cypress, Selenium, Playwright, Pytest)
+- SQL (data validation)
+- Git & GitHub, GitHub Actions CI
 
 ### Skills
 
@@ -38,8 +25,8 @@ Here are some ideas to get you started:
 - Test Case Design
 - STLC / SDLC
 - API Testing (Postman)
-- Performance Testing (JMeter)
-- Automation Testing (Selenium)
+- Automation Testing (Cypress, Selenium, Playwright)
+- Defect Reporting and Tracking
 - Version Control (Git, GitHub)
 
 ### Soft Skill
@@ -58,3 +45,5 @@ Here are some ideas to get you started:
 | [🧪 SauceDemo – Manual Testing](https://github.com/tegargr28/saucedemo-manual-testing) | 66 test cases across 6 modules (Login, Products, Cart, Checkout, Menu, Special Users) and 4 documented bugs on the SauceDemo app. |
 | [🏦 ParaBank – Manual, API, SQL & Automation Testing](https://github.com/tegargr28/digital-banking-qa) | 47 executed test cases (33 UI, 8 API, 6 SQL) managed in an Excel workbook with RTM, 8 documented bugs including 3 Critical, Postman API testing, SQL testing on a synthetic dataset, and Selenium automation with GitHub Actions CI on the ParaBank demo. |
 | [🛒 CHALIGULA – Manual, API & Automation Testing](https://github.com/tegargr28/chaligula-qa) | QA for a live e-commerce app I built and deployed myself: 13 manual test cases and 29 API cases executed against the production API (28 passed), a pytest and Playwright automation suite, and 2 documented defects, all traced in one Excel workbook with RTM. |
+| [🤖 AI Web Tester Agent](https://github.com/tegargr28/ai-web-tester-agent) | An AI agent that tests web apps through a real browser from a URL and a test brief, logs every step, and writes bug reports. |
+| [🧠 QA Knowledge Platform](https://github.com/tegargr28/qa-knowledge-platform) | A RAG assistant over my QA portfolio documents with citation checking and a 25-question evaluation gate. |
